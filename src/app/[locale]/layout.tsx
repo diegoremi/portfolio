@@ -4,8 +4,10 @@ import { getMessages, getTranslations } from 'next-intl/server';
 import { ThemeProvider } from 'next-themes';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
+import type { Metadata } from 'next';
 import { routing } from '@/i18n/routing';
 import { getTranslations as getT } from 'next-intl/server';
+import { alternateLanguages, localeUrls, ogImage, siteUrl } from '@/lib/seo';
 import '../globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -28,11 +30,16 @@ export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
-}) {
+}): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'metadata' });
+  const localeKey = routing.locales.includes(locale as (typeof routing.locales)[number])
+    ? (locale as (typeof routing.locales)[number])
+    : routing.defaultLocale;
+  const canonicalUrl = localeUrls[localeKey];
 
   return {
+    metadataBase: new URL(siteUrl),
     title: t('title'),
     description: t('description'),
     keywords: [
@@ -40,12 +47,30 @@ export async function generateMetadata({
       'TypeScript',
       'Senior Developer',
       'Frontend Engineer',
-      'React',
-      'Node.js',
-      'Spain',
-      'EU',
+      'Remote Angular TypeScript Developer',
+      'Angular consultant Brazil',
+      'Angular contractor Brazil',
+      'Latin America timezone',
+      'Frontend Architecture',
+      'OAuth',
+      'OIDC',
       'Remote',
     ],
+    alternates: {
+      canonical: canonicalUrl,
+      languages: alternateLanguages,
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+        'max-video-preview': -1,
+      },
+    },
     icons: {
       icon: [
         { url: '/favicon/favicon.svg', type: 'image/svg+xml' },
@@ -58,8 +83,21 @@ export async function generateMetadata({
     openGraph: {
       title: t('title'),
       description: t('description'),
-      url: 'https://diegoremicio.dev',
+      url: canonicalUrl,
+      siteName: 'Diego Remicio',
       type: 'website' as const,
+      locale: localeKey === 'es' ? 'es_ES' : localeKey === 'pt' ? 'pt_BR' : 'en_US',
+      alternateLocale: ['en_US', 'es_ES', 'pt_BR'].filter(
+        (ogLocale) =>
+          ogLocale !== (localeKey === 'es' ? 'es_ES' : localeKey === 'pt' ? 'pt_BR' : 'en_US')
+      ),
+      images: [ogImage],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: t('title'),
+      description: t('description'),
+      images: [ogImage.url],
     },
   };
 }
@@ -74,6 +112,34 @@ export default async function LocaleLayout({
   const { locale } = await params;
   const messages = await getMessages();
   const tNav = await getT({ locale, namespace: 'nav' });
+  const personJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: 'Diego Remicio',
+    jobTitle: 'Senior Angular and TypeScript Developer',
+    url: siteUrl,
+    email: 'mailto:diego.remicio.dev@gmail.com',
+    address: {
+      '@type': 'PostalAddress',
+      addressCountry: 'BR',
+    },
+    knowsAbout: [
+      'Angular',
+      'TypeScript',
+      'RxJS',
+      'OAuth',
+      'OIDC',
+      'Frontend Architecture',
+      'Performance Optimization',
+      'Next.js',
+      'Node.js',
+      'LLM APIs',
+    ],
+    sameAs: [
+      'https://www.linkedin.com/in/diego-remicio/',
+      'https://github.com/diegoremi',
+    ],
+  };
 
   return (
     <html lang={locale} suppressHydrationWarning>
@@ -95,6 +161,10 @@ export default async function LocaleLayout({
         </ThemeProvider>
         <Analytics />
         <SpeedInsights />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
       </body>
     </html>
   );

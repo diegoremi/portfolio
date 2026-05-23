@@ -9,13 +9,13 @@ export default function Hero() {
   return (
     <section id="hero" className="flex min-h-[calc(100vh-65px)] items-center px-6 py-20 sm:px-8">
       <div className="hero-stagger mx-auto w-full max-w-4xl">
-        <h1 className="text-5xl font-bold tracking-tight text-[var(--foreground)] sm:text-7xl lg:text-8xl">
+        <p className="font-mono text-sm font-medium text-[var(--accent)] sm:text-base">
           {t('name')}
-        </h1>
-
-        <p className="mt-4 font-mono text-lg text-[var(--accent)] sm:text-xl">
-          {t('title')}
         </p>
+
+        <h1 className="mt-4 max-w-4xl text-4xl font-bold tracking-tight text-[var(--foreground)] sm:text-6xl lg:text-7xl">
+          {t('title')}
+        </h1>
 
         <p className="mt-6 max-w-xl text-base leading-relaxed text-[var(--muted)] sm:text-lg">
           {t('description')}

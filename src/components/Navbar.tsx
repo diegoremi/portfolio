@@ -5,7 +5,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import LanguageSwitcher from './LanguageSwitcher';
 import ThemeToggle from './ThemeToggle';
 
-const sections = ['about', 'experience', 'skills', 'projects', 'contact'] as const;
+const sections = ['about', 'experience', 'skills', 'services', 'projects', 'contact'] as const;
 
 function prefersReducedMotion() {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches;

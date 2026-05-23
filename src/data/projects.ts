@@ -16,11 +16,10 @@ export const projects: ProjectItem[] = [
     liveUrl: 'https://www.clavedetuser.com/',
   },
   {
-    id: 'cgestiona',
-    techs: ['React', 'Vite', 'Markdown', 'Decap CMS', 'Netlify'],
+    id: 'otraAppFutbol',
+    techs: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS'],
     featured: true,
-    image: '/cgestiona.png',
-    liveUrl: 'https://cgestiona.com/',
+    image: '/otraappdefutbol.png',
   },
   {
     id: 'aiMath',

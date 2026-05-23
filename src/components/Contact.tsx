@@ -8,7 +8,7 @@ export default function Contact() {
     <section id="contact" className="px-6 py-32 sm:px-8">
       <div className="mx-auto max-w-4xl">
         <h2 className="flex items-baseline gap-2 text-2xl font-bold tracking-tight text-[var(--foreground)]">
-          <span className="font-mono text-base font-normal text-[var(--accent)]">05.</span>
+          <span className="font-mono text-base font-normal text-[var(--accent)]">06.</span>
           {t('title')}
         </h2>
 

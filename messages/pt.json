@@ -1,12 +1,13 @@
 {
   "metadata": {
-    "title": "Diego Remicio — Desenvolvedor Senior Angular/TypeScript",
-    "description": "Portf\u00f3lio de Diego Remicio. Mais de 9 anos desenvolvendo aplica\u00e7\u00f5es web empresariais para United Airlines, JPMorgan e WeightWatchers. Angular, TypeScript, React, Node.js."
+    "title": "Diego Remicio | Desenvolvedor Angular Senior e TypeScript no Brasil",
+    "description": "Desenvolvedor Angular Senior e TypeScript com mais de 9 anos de experi\u00eancia criando aplica\u00e7\u00f5es enterprise para United Airlines, JPMorgan e WeightWatchers. Dispon\u00edvel remoto, contrato ou full-time."
   },
   "nav": {
     "about": "Sobre",
     "experience": "Experi\u00eancia",
     "skills": "Habilidades",
+    "services": "Servi\u00e7os",
     "projects": "Projetos",
     "contact": "Contato",
     "downloadCV": "CV",
@@ -16,24 +17,24 @@
   },
   "hero": {
     "name": "Diego Remicio",
-    "title": "Desenvolvedor Senior Angular/TypeScript",
-    "description": "Mais de 9 anos criando aplica\u00e7\u00f5es web empresariais para United Airlines, JPMorgan e WeightWatchers",
+    "title": "Desenvolvedor Angular Senior e TypeScript baseado no Brasil",
+    "description": "Ajudo times enterprise a construir aplica\u00e7\u00f5es Angular escal\u00e1veis, fluxos de autentica\u00e7\u00e3o, bibliotecas de componentes compartilhadas e UIs de alta performance.",
     "location": "Baseado no Brasil (UTC\u22123) \u00b7 Nacional peruano \u00b7 Aberto a reloca\u00e7\u00e3o",
     "availability": "Dispon\u00edvel para contrato e tempo integral \u00b7 Remoto ou presencial \u00b7 Sobreposi\u00e7\u00e3o de fuso US/EU",
     "downloadCV": "Baixar CV",
-    "getInTouch": "Entrar em contato",
+    "getInTouch": "Dispon\u00edvel para roles Angular/TypeScript",
     "workAuthTitle": "Disponibilidade",
     "workAuthText": "Baseado em S\u00e3o Paulo, Brasil. Dispon\u00edvel para trabalho remoto global com sobreposi\u00e7\u00e3o de fuso hor\u00e1rio US/EU. Nacional peruano com documenta\u00e7\u00e3o regularizada no Brasil (CRNM)."
   },
   "about": {
-    "title": "Sobre",
+    "title": "Sobre mim \u2014 Desenvolvedor Angular Senior",
     "p1": "Sou um desenvolvedor Senior Angular/TypeScript com mais de 9 anos de experi\u00eancia em aplica\u00e7\u00f5es web de n\u00edvel empresarial. Trabalhei em plataformas de opera\u00e7\u00f5es de pilotos na United Airlines, ferramentas financeiras no JPMorgan e sistemas CRM no WeightWatchers \u2014 sempre focado em arquitetura de autentica\u00e7\u00e3o (OAuth/OIDC), performance de UI em escala e bibliotecas de componentes compartilhados para m\u00faltiplas equipes.",
     "p2": "Acelero entregas atrav\u00e9s de desenvolvimento assistido por IA (Claude Code, Cursor, Copilot), mantendo o julgamento arquitet\u00f4nico que ferramentas de IA n\u00e3o conseguem substituir. Meu projeto de tese integrou APIs de LLM em uma plataforma educacional com prompts controlados e feature flags para testes A/B.",
     "p3": "Atualmente baseado em S\u00e3o Paulo, Brasil. Trilingue: espanhol (nativo), ingl\u00eas (avan\u00e7ado), portugu\u00eas (profissional).",
     "photoAlt": "Diego Remicio, Desenvolvedor Senior Angular/TypeScript"
   },
   "experience": {
-    "title": "Experi\u00eancia",
+    "title": "Experi\u00eancia enterprise em Angular, TypeScript e Frontend Architecture",
     "taller": {
       "role": "Desenvolvedor Angular Senior",
       "company": "Taller Technologies \u2192 United Airlines",
@@ -50,7 +51,7 @@
       "company": "Freelance",
       "date": "2024 \u2013 2025",
       "location": "",
-      "bullet1": "C Gestiona \u2014 Site de marketing React + Vite com blog Markdown, Decap CMS, Netlify Functions",
+      "bullet1": "Outra App de Futebol \u2014 Aplica\u00e7\u00e3o web Next.js + TypeScript para acompanhar partidas, times e competi\u00e7\u00f5es",
       "bullet2": "Clave de tu Ser \u2014 Plataforma Next.js + Prisma + NextAuth; admin CRUD de reservas; e-mails transacionais (Resend)"
     },
     "oktana": {
@@ -78,15 +79,45 @@
     }
   },
   "skills": {
-    "title": "Habilidades",
+    "title": "Habilidades t\u00e9cnicas: Angular, TypeScript, RxJS, Auth, Performance e IA",
     "frontend": "Frontend",
     "backend": "Backend",
     "authInfra": "Auth e Infraestrutura",
     "performance": "Performance",
     "aiLlm": "IA e LLM"
   },
+  "services": {
+    "title": "Servi\u00e7os: como posso ajudar",
+    "description": "Suporte focado para times frontend enterprise que precisam de entrega Angular confi\u00e1vel, arquitetura limpa e performance de UI mensur\u00e1vel.",
+    "items": {
+      "angularArchitecture": {
+        "title": "Arquitetura frontend Angular",
+        "description": "Desenho de m\u00f3dulos Angular escal\u00e1veis, limites de estado e padr\u00f5es TypeScript sustent\u00e1veis."
+      },
+      "enterpriseUi": {
+        "title": "Desenvolvimento UI enterprise",
+        "description": "Constru\u00e7\u00e3o de interfaces de produ\u00e7\u00e3o para fluxos complexos, telas com muitos dados e plataformas multi-time."
+      },
+      "authFlows": {
+        "title": "Fluxos de autentica\u00e7\u00e3o OAuth/OIDC",
+        "description": "Implementa\u00e7\u00e3o de autentica\u00e7\u00e3o segura, guards, interceptors e renova\u00e7\u00e3o de tokens."
+      },
+      "componentLibraries": {
+        "title": "Bibliotecas de componentes e design systems",
+        "description": "Cria\u00e7\u00e3o de bases UI compartilhadas que reduzem duplica\u00e7\u00e3o e melhoram a consist\u00eancia da entrega."
+      },
+      "performance": {
+        "title": "Otimiza\u00e7\u00e3o de performance frontend",
+        "description": "Melhoria de responsividade com OnPush, lazy loading, cache, virtual scroll e ajuste de renderiza\u00e7\u00e3o."
+      },
+      "aiWorkflows": {
+        "title": "Fluxos de desenvolvimento assistidos por IA",
+        "description": "Uso de ferramentas LLM para acelerar entregas mantendo claros os padr\u00f5es de arquitetura, testes e review."
+      }
+    }
+  },
   "projects": {
-    "title": "Projetos",
+    "title": "Projetos full-stack e frontend",
     "featured": "Destaque",
     "freelanceWork": "Freelance",
     "otherProjects": "Outros Projetos",
@@ -94,9 +125,9 @@
       "title": "Clave de tu Ser",
       "description": "Plataforma full-stack de reservas para uma consultoria de numerologia. Desenvolvida com Next.js 14, Prisma ORM e NextAuth para autentica\u00e7\u00e3o segura do admin. Inclui e-mails transacionais automatizados via Resend, CRUD de agendamentos com integra\u00e7\u00e3o de calend\u00e1rio e fluxo de reservas responsivo para o cliente."
     },
-    "cgestiona": {
-      "title": "C Gestiona",
-      "description": "Site de marketing para uma consultoria cont\u00e1bil. Desenvolvido com React + Vite com blog baseado em Markdown, Decap CMS para gest\u00e3o de conte\u00fado e Netlify Functions para tratamento de formul\u00e1rios e l\u00f3gica serverless."
+    "otraAppFutbol": {
+      "title": "Outra App de Futebol",
+      "description": "Aplica\u00e7\u00e3o web para acompanhar partidas, times e competi\u00e7\u00f5es de futebol com uma experi\u00eancia r\u00e1pida, clara e responsiva. O projeto prioriza uma interface simples, navega\u00e7\u00e3o intuitiva e apresenta\u00e7\u00e3o organizada de informa\u00e7\u00f5es esportivas."
     },
     "aiMath": {
       "title": "Plataforma de Aprendizado Matem\u00e1tico com IA",
@@ -104,8 +135,8 @@
     }
   },
   "contact": {
-    "title": "Vamos trabalhar juntos.",
-    "description": "Dispon\u00edvel para oportunidades de contrato e tempo integral. Baseado no Brasil com sobreposi\u00e7\u00e3o de fuso hor\u00e1rio US/EU.",
+    "title": "Dispon\u00edvel para roles remotos Angular e TypeScript",
+    "description": "Aberto a roles remotos, contrato ou full-time com times que precisam de suporte senior em Angular, TypeScript e arquitetura frontend no fuso hor\u00e1rio da Am\u00e9rica Latina.",
     "email": "diego.remicio.dev@gmail.com"
   },
   "footer": {

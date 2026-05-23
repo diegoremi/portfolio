@@ -13,7 +13,7 @@ export default function Projects() {
     <section id="projects" className="px-6 py-24 sm:px-8">
       <div className="mx-auto max-w-4xl">
         <h2 className="flex items-baseline gap-2 text-2xl font-bold tracking-tight text-[var(--foreground)]">
-          <span className="font-mono text-base font-normal text-[var(--accent)]">04.</span>
+          <span className="font-mono text-base font-normal text-[var(--accent)]">05.</span>
           {t('title')}
         </h2>
 
@@ -24,7 +24,7 @@ export default function Projects() {
               key={p.id}
               className="group overflow-hidden rounded-sm border border-[var(--border)] bg-[var(--card)] transition-colors duration-200 hover:border-[var(--accent)]/30"
             >
-              {p.image && (
+              {p.image && p.liveUrl && (
                 <a
                   href={p.liveUrl}
                   target="_blank"
@@ -40,6 +40,18 @@ export default function Projects() {
                   />
                   <div className="absolute inset-0 bg-[var(--background)]/10 transition-opacity duration-300 group-hover:opacity-0" />
                 </a>
+              )}
+              {p.image && !p.liveUrl && (
+                <div className="relative block aspect-[16/9] overflow-hidden">
+                  <Image
+                    src={p.image}
+                    alt={t(`${p.id}.title`)}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 896px"
+                    className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                  />
+                  <div className="absolute inset-0 bg-[var(--background)]/10 transition-opacity duration-300 group-hover:opacity-0" />
+                </div>
               )}
 
               <div className="px-5 py-5 sm:px-6">
