@@ -147,7 +147,7 @@ footer {
 }
 .section-head,
 .bar,
-.card h3 a,
+.card h3 button,
 footer,
 summary {
   display: flex;
@@ -343,6 +343,7 @@ h1::after {
   margin-top: 25px;
 }
 .card {
+  position: relative;
   background: var(--card);
   border-radius: 15px;
   box-shadow: 0 0 0 1px var(--line);
@@ -371,11 +372,22 @@ h1::after {
 .card h3 {
   margin: 8px 0 7px;
 }
-.card h3 a:hover {
+.card h3 button {
+  width: 100%;
+  text-align: left;
+  letter-spacing: inherit;
+}
+.card h3 button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 15px;
+}
+.card h3 button:hover {
   color: var(--accent);
 }
-.card h3 a:hover svg {
-  transform: translate(2px, -2px);
+.card h3 button:hover svg {
+  transform: scale(1.08);
 }
 .brief {
   color: var(--muted);
@@ -401,7 +413,6 @@ h1::after {
   overflow: hidden;
   aspect-ratio: 2.03;
   border-radius: 15px 15px 0 0;
-  cursor: zoom-in;
 }
 .preview::before {
   content: '';
@@ -421,18 +432,18 @@ h1::after {
     transparent 12px
   );
 }
-.aiMath {
+.ludia {
   background: linear-gradient(124deg, #a4a6fb, #d7bfff 54%, #8787ee);
   --tilt: 3deg;
 }
-.aiMath::before {
+.ludia::before {
   background: radial-gradient(#ffffff85 0.8px, transparent 1px) 0 0 / 13px 13px;
 }
-.builder {
+.tutor {
   background: linear-gradient(135deg, #ffac88, #fc8a94, #df4974);
   --tilt: -3deg;
 }
-.builder::before {
+.tutor::before {
   background: repeating-linear-gradient(135deg, transparent 0 16px, #fff2 17px, transparent 18px);
 }
 .preview img {
@@ -444,12 +455,12 @@ h1::after {
   transform: rotate(var(--tilt));
   transition: transform 0.4s;
 }
-.aiMath img {
-  width: 76%;
-  margin-top: 6%;
+.ludia img {
+  width: 80%;
+  margin-top: 5%;
   transform-origin: 50% 32%;
 }
-.builder img {
+.tutor img {
   width: 81%;
   margin-top: 6%;
   transform-origin: 50% 32%;
@@ -458,7 +469,7 @@ h1::after {
   .card:hover {
     transform: translateY(-4px);
   }
-  .preview:hover img {
+  .card:hover .preview img {
     transform: rotate(0) scale(1.04);
   }
 }
@@ -502,6 +513,10 @@ footer a,
   color: var(--muted);
   max-width: 70ch;
   margin-bottom: 20px;
+}
+.modal-inner .sample {
+  font-size: 14px;
+  margin-top: -8px;
 }
 .modal-inner a {
   width: fit-content;
@@ -645,7 +660,7 @@ footer {
     padding: 0 14px;
     gap: 8px;
   }
-  .card h3 a {
+  .card h3 button {
     gap: 4px;
   }
   .card h3 {
@@ -872,7 +887,7 @@ footer {
   .actions {
     gap: 8px;
   }
-  .card h3 a {
+  .card h3 button {
     gap: 5px;
   }
   .tech {
@@ -897,7 +912,7 @@ footer {
   .card:hover {
     transform: none;
   }
-  .preview:hover img {
+  .card:hover .preview img {
     transform: rotate(var(--tilt));
   }
 }

@@ -53,7 +53,10 @@ export async function generateMetadata({
     keywords: [
       'Angular',
       'TypeScript',
-      'Senior Developer',
+      'Node.js',
+      'Applied AI',
+      'AI-Assisted Development',
+      'Senior Software Engineer',
       'Frontend Engineer',
       'Remote Angular TypeScript Developer',
       'Angular consultant Brazil',
@@ -144,6 +147,7 @@ export default async function LocaleLayout({
       'Next.js',
       'Node.js',
       'LLM APIs',
+      'Gemini Live',
     ],
     sameAs: ['https://www.linkedin.com/in/diego-remicio/', 'https://github.com/diegoremi'],
   };

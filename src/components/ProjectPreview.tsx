@@ -9,18 +9,29 @@ import { Icon } from './Icons';
 export default function ProjectPreview({ project }: { project: (typeof projects)[number] }) {
   const ref = useRef<HTMLDialogElement>(null);
   const t = useTranslations('projects');
-  const { id, image, title, width, height, url } = project;
+  const { id, image, title, width, height, url, techs } = project;
+
   return (
-    <>
-      <button
-        className={'preview ' + id}
-        type="button"
-        aria-haspopup="dialog"
-        aria-label={t('preview', { title })}
-        onClick={() => ref.current?.showModal()}
-      >
+    <article className="card">
+      <div className={'preview ' + id}>
         <Image src={image} alt="" width={width} height={height} unoptimized />
-      </button>
+      </div>
+      <div className="info">
+        <p className="kind">{t(id + '.type')}</p>
+        <h3>
+          <button
+            type="button"
+            aria-haspopup="dialog"
+            aria-label={t('preview', { title })}
+            onClick={() => ref.current?.showModal()}
+          >
+            {title}
+            <Icon name="expand" size={19} />
+          </button>
+        </h3>
+        <p className="brief">{t(id + '.description')}</p>
+        <p className="tech">{techs.join(' · ')}</p>
+      </div>
       <dialog
         ref={ref}
         aria-labelledby={id + '-title'}
@@ -37,12 +48,13 @@ export default function ProjectPreview({ project }: { project: (typeof projects)
           </div>
           <Image src={image} alt={t(id + '.alt')} width={width} height={height} unoptimized />
           <p>{t(id + '.detail')}</p>
-          <a className="btn primary" href={url} target="_blank" rel="noopener noreferrer">
-            {t(id === 'clave' ? 'visit' : 'code')}
+          {!url && <p className="sample">{t('sample')}</p>}
+          <a className="btn primary" href={url ?? image} target="_blank" rel="noopener noreferrer">
+            {t(url ? 'visit' : 'fullSize')}
             <Icon name="arrow" />
           </a>
         </div>
       </dialog>
-    </>
+    </article>
   );
 }

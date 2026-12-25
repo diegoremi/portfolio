@@ -19,20 +19,7 @@ export default function Projects() {
       </div>
       <div className="deck">
         {projects.map((project) => (
-          <article className="card" key={project.id}>
-            <ProjectPreview project={project} />
-            <div className="info">
-              <p className="kind">{t(project.id + '.type')}</p>
-              <h3>
-                <a href={project.url} target="_blank" rel="noopener noreferrer">
-                  {project.title}
-                  <Icon name="arrow" size={20} />
-                </a>
-              </h3>
-              <p className="brief">{t(project.id + '.description')}</p>
-              <p className="tech">{project.techs.join(' · ')}</p>
-            </div>
-          </article>
+          <ProjectPreview key={project.id} project={project} />
         ))}
       </div>
     </section>

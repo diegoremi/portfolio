@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Diego Remicio | Senior Software Engineer · Angular & TypeScript",
-    "description": "Ingeniero de software en Curitiba, Brasil. Una década desarrollando aplicaciones web, con experiencia en proyectos para United Airlines, JPMorgan y WeightWatchers."
+    "description": "Senior Software Engineer en Curitiba, Brasil. Una década desarrollando aplicaciones web con equipos internacionales. Angular, TypeScript, Node.js e IA aplicada a voz y atención al cliente."
   },
   "nav": {
     "about": "Sobre mí",
@@ -17,7 +17,7 @@
   "hero": {
     "title": "Senior Software Engineer",
     "availability": "Disponible para trabajo remoto y reubicación",
-    "description": "Desarrollo y modernizo aplicaciones web con Angular, TypeScript y Node.js.",
+    "description": "Desarrollo aplicaciones con Angular, TypeScript y Node.js. Aplico IA a la enseñanza de idiomas y la atención al cliente.",
     "work": "Ver proyectos",
     "downloadCV": "Descargar CV",
     "play": "Reanudar animaciones",
@@ -26,34 +26,35 @@
   "projects": {
     "title": "Proyectos destacados",
     "location": "Curitiba, Brasil · UTC−3",
-    "preview": "Ver captura de {title}",
+    "preview": "Ver detalles de {title}",
     "close": "Cerrar vista previa",
     "visit": "Visitar sitio",
-    "code": "Ver en GitHub",
+    "fullSize": "Abrir captura completa",
+    "sample": "Proyecto privado. La captura muestra la aplicación con datos de ejemplo.",
     "clave": {
       "type": "Freelance",
       "description": "Reservas en línea para consultas de numerología.",
       "alt": "Portada de Clave de tu Ser con acceso a la calculadora de numerología.",
       "detail": "Desarrollé un sistema de reservas para una consultora de numerología. Sus clientes eligen un horario y reciben una confirmación por correo. Ella gestiona la disponibilidad y las citas en un calendario privado."
     },
-    "aiMath": {
-      "type": "Investigación académica",
-      "description": "Ejercicios adaptativos de matemáticas con pistas personalizadas.",
-      "alt": "Pantalla de práctica de Math Lab con una ecuación cuadrática de ejemplo y tres opciones.",
-      "detail": "Creé esta plataforma para un estudio con grupos de estudiantes. Usa IA para generar ejercicios y ofrecer pistas. La captura muestra la pantalla de práctica con datos de ejemplo."
+    "ludia": {
+      "type": "IA en atención al cliente",
+      "description": "Un agente puede retomar un chat de WhatsApp con todo el historial de la IA.",
+      "alt": "Bandeja de LUDIA con mensajes de una clienta, el asistente de IA y un agente en un mismo chat.",
+      "detail": "Creé una bandeja compartida donde los agentes pueden tomar una conversación de WhatsApp, responder y devolverle el control a la IA. El sistema registra cada cambio y verifica quién está a cargo antes de enviar una respuesta automática."
     },
-    "builder": {
-      "type": "Herramienta de desarrollo",
-      "description": "Formularios reactivos de Angular a partir de un esquema JSON.",
-      "alt": "Angular Form Builder con el esquema JSON y el código TypeScript generado.",
-      "detail": "Creé una herramienta que convierte un esquema JSON en una interfaz de TypeScript, un FormGroup de Angular con validaciones y una plantilla HTML. Cada archivo se puede copiar al proyecto."
+    "tutor": {
+      "type": "IA de voz en tiempo real",
+      "description": "Práctica oral de portugués brasileño con correcciones en español.",
+      "alt": "Conversación en una cafetería con una explicación en español del plural de pão.",
+      "detail": "Conecté el navegador directamente con Gemini Live para las conversaciones de voz. FastAPI emite un token temporal y guarda cada intercambio. El estudiante puede interrumpir al tutor y revisar las correcciones sin cortar la conversación."
     }
   },
   "experience": {
     "title": "Experiencia",
     "taller": {
       "date": "May 2023 – Actualidad",
-      "summary": "Modernizo herramientas de programación de turnos para las tripulaciones de United Airlines. Implementé la autenticación compartida en Angular y trabajé en los filtros y el ordenamiento de los intercambios de turnos."
+      "summary": "Modernizo las herramientas de gestión de turnos de United Airlines. Implementé la autenticación compartida en cinco módulos de Angular, los controles de ordenamiento y varios de los 28 tipos de filtro para buscar viajes que intercambiar."
     },
     "oktana": {
       "date": "Jun 2021 – Abr 2023",
@@ -76,14 +77,14 @@
     "title": "Sobre mí",
     "p1": "Soy ingeniero de software y vivo en Curitiba, Brasil. Empecé a desarrollar sitios web en Wunderman en 2016. Desde entonces he trabajado con equipos internacionales en aviación, finanzas y educación.",
     "p2": "Me especializo en Angular, TypeScript y RxJS. Me gusta convertir reglas de negocio complejas en interfaces fáciles de usar. También he desarrollado servicios backend con Node.js.",
-    "p3": "Uso IA a diario para entender código existente, planificar cambios e investigar errores. Con la plataforma de matemáticas también pude integrar IA en un producto educativo."
+    "p3": "Uso Claude Code con Azure DevOps y Chrome DevTools mediante MCP para planificar cambios e investigar errores. También he integrado IA en un tutor de voz y en una bandeja de WhatsApp donde un agente puede retomar la conversación."
   },
   "skills": {
     "title": "Tecnologías",
     "frontend": "Frontend",
     "backend": "Backend",
     "performance": "Rendimiento",
-    "aiLlm": "IA y depuración"
+    "aiLlm": "IA aplicada y herramientas"
   },
   "services": {
     "title": "Cómo puedo ayudar",

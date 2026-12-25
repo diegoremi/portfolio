@@ -20,7 +20,7 @@ Personal portfolio built with Next.js 15 and React 19. The Atardecer design uses
 - SVG and CSS animation with a pause button, offscreen suspension and a static `prefers-reduced-motion` variant
 - Hash-based navigation with URL sync (`/#about`, `/#experience`, etc.)
 - Responsive navigation. The header language selects the CV in the hero.
-- Project thumbnails open full screenshots in native dialogs. Project titles link to the live site or public source.
+- Each project opens a native dialog with its screenshot and implementation details. Clave de tu Ser links to the live site. The two AI projects offer full-size images without linking to private repositories.
 - Accessible: semantic HTML, focus rings, keyboard navigable
 
 ## Sections
@@ -76,7 +76,7 @@ Private project. All rights reserved.
 
 ## Updating screenshots
 
-Keep the WebP assets in `public/work` and their dimensions in `src/data/projects.ts` in sync. Clave de tu Ser uses the existing public homepage capture without the browser toolbar. Math Lab shows the actual practice page running locally with a sample exercise. Angular Form Builder shows the included example after generating code and selecting Form.ts. Keep personal account details and student data out of screenshots.
+Keep the WebP assets in `public/work` and their dimensions in `src/data/projects.ts` in sync. Clave de tu Ser uses the existing public homepage capture without the browser toolbar. LUDIA Chat shows a WhatsApp support conversation after a human agent has taken over. Local Portuguese Tutor shows a practice session with a correction expanded. Capture both frontends locally with synthetic fixtures only. Never include real users, conversations, credentials or links to private source code.
 
 ## Preview checks
 

@@ -29,6 +29,7 @@ export function GithubIcon({ size = 20 }: { size?: number }) {
 }
 
 const paths = {
+  expand: 'M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5',
   arrow: 'M5 19 19 5M6 5h13v13',
   down: 'M12 3v18m-8-8 8 8 8-8',
   up: 'M12 21V3M4 11l8-8 8 8',
