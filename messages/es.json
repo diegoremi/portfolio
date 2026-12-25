@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "description": "Ingeniero de software en Curitiba, Brasil. Desarrollo aplicaciones web desde 2016, entre ellas herramientas de gestión de turnos y un tutor de portugués con IA."
+    "description": "Diego Remicio, ingeniero de software en Curitiba, Brasil. Desarrollo web desde 2016 con experiencia en Angular, TypeScript, Node.js e IA aplicada."
   },
   "nav": {
     "about": "Sobre mí",
@@ -15,7 +15,7 @@
   },
   "hero": {
     "availability": "Abierto a trabajo remoto y reubicación",
-    "description": "Desarrollo herramientas para gestionar los turnos de las tripulaciones de United Airlines. Mis proyectos incluyen un tutor de portugués por voz y una bandeja compartida de WhatsApp para equipos de soporte.",
+    "description": "Desarrollo aplicaciones web desde 2016 en sectores como la aviación, las finanzas y la educación. En mis proyectos personales exploro el uso de IA en interfaces de voz y texto.",
     "work": "Ver proyectos",
     "downloadCV": "Descargar CV",
     "play": "Reanudar animaciones",
@@ -54,7 +54,7 @@
     "title": "Experiencia",
     "taller": {
       "date": "may 2023 – actualidad",
-      "summary": "Participo en la migración de pantallas de gestión de turnos de Angular 8 y 9 a Angular 20. Mis cambios abarcan al menos seis repositorios. Implementé la autenticación en cinco módulos, el ordenamiento y varios de los 28 tipos de filtro para intercambiar vuelos."
+      "summary": "Trabajo en la modernización de aplicaciones Angular junto con los equipos de backend y QA. También participé en la creación de una biblioteca de componentes compartidos."
     },
     "oktana": {
       "date": "jun 2021 – abr 2023",
@@ -84,7 +84,7 @@
   "about": {
     "title": "Sobre mí",
     "p1": "Soy ingeniero de software y vivo en Curitiba, Brasil. Empecé a desarrollar aplicaciones web en Wunderman en 2016 y usé Angular por primera vez en Globant en 2018.",
-    "p2": "Me especializo en Angular, TypeScript y RxJS. En Taller desarrollo herramientas para que las tripulaciones gestionen sus horarios e intercambien vuelos. En Oktana trabajé en las API de Node.js para WeightWatchers.",
+    "p2": "Me especializo en desarrollo frontend con Angular, TypeScript y RxJS. En Oktana también trabajé en las API de Node.js para WeightWatchers.",
     "p3": "Uso Claude Code con Azure DevOps y Chrome DevTools mediante MCP para investigar errores y validar correcciones. En mis proyectos de IA he trabajado con Gemini Live para conversaciones de voz en tiempo real y con DeepSeek para una demo de chat web.",
     "background": "Educación, credenciales e idiomas",
     "upn": {
