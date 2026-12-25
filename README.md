@@ -1,26 +1,26 @@
 # Diego Remicio — Portfolio
 
-Personal portfolio built with Next.js 15, React 19, and Tailwind CSS 4. Dark-first design with a technical, developer-culture aesthetic.
+Personal portfolio built with Next.js 15 and React 19. The Atardecer design uses a pixel-art illustration of Curitiba, an animated skyline and screenshots of three projects.
 
 ## Tech Stack
 
 - **Framework:** Next.js 15.5 (App Router)
-- **UI:** React 19, Tailwind CSS 4
+- **UI:** React 19, CSS and SVG
 - **Language:** TypeScript
 - **i18n:** next-intl (English, Spanish, Portuguese)
 - **Theming:** next-themes (dark/light)
-- **Fonts:** Geist Sans, Geist Mono
+- **Fonts:** Self-hosted DM Sans, Space Grotesk and DM Mono. Licenses are in `src/app/fonts`.
 - **Package Manager:** pnpm
 - **Deployment:** Vercel
 
 ## Features
 
 - Internationalized content (EN/ES/PT) with locale-based routing
-- Dark/light theme toggle with system preference detection
-- Scroll-driven animations via IntersectionObserver (respects `prefers-reduced-motion`)
+- Dark theme by default with a persistent light theme option
+- SVG and CSS animation with a pause button, offscreen suspension and a static `prefers-reduced-motion` variant
 - Hash-based navigation with URL sync (`/#about`, `/#experience`, etc.)
-- Responsive navbar with contextual Download CV button
-- Featured project cards with live site links
+- Responsive navigation. The header language selects the CV in the hero.
+- Project thumbnails open full screenshots in native dialogs. Project titles link to the live site or public source.
 - Accessible: semantic HTML, focus rings, keyboard navigable
 
 ## Sections
@@ -28,10 +28,11 @@ Personal portfolio built with Next.js 15, React 19, and Tailwind CSS 4. Dark-fir
 | Section    | Component         |
 |------------|-------------------|
 | Hero       | `Hero.tsx`        |
-| About      | `About.tsx`       |
-| Experience | `Experience.tsx`  |
-| Skills     | `Skills.tsx`      |
 | Projects   | `Projects.tsx`    |
+| Experience | `Experience.tsx`  |
+| About      | `About.tsx`       |
+| Skills     | `Skills.tsx`      |
+| Services   | `Services.tsx`    |
 | Contact    | `Contact.tsx`     |
 
 ## Project Structure
@@ -71,3 +72,14 @@ Deployed on [Vercel](https://vercel.com). Push to `master` triggers automatic de
 ## License
 
 Private project. All rights reserved.
+
+
+## Updating screenshots
+
+Keep the WebP assets in `public/work` and their dimensions in `src/data/projects.ts` in sync. Clave de tu Ser uses the existing public homepage capture without the browser toolbar. Math Lab shows the actual practice page running locally with a sample exercise. Angular Form Builder shows the included example after generating code and selecting Form.ts. Keep personal account details and student data out of screenshots.
+
+## Preview checks
+
+- Build the site and check `/en`, `/es` and `/pt` at desktop and phone sizes.
+- Verify the localized CV, theme persistence, keyboard navigation, dialogs and anchor links.
+- Check the pause control, reduced motion setting and offscreen animation suspension.

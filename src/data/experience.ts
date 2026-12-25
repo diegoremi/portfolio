@@ -1,33 +1,12 @@
-export interface ExperienceItem {
-  id: string;
-  bulletCount: number;
-  techs: string[];
-}
-
-export const experiences: ExperienceItem[] = [
-  {
-    id: 'taller',
-    bulletCount: 5,
-    techs: ['Angular', 'TypeScript', 'RxJS', 'Angular CDK/Material', 'OAuth/OIDC', 'Datadog', 'Dynatrace'],
-  },
-  {
-    id: 'freelance',
-    bulletCount: 2,
-    techs: ['React', 'Next.js', 'TypeScript', 'Prisma', 'NextAuth', 'Resend', 'Netlify', 'Vercel'],
-  },
+export const experiences = [
+  { id: 'taller', company: 'Taller', client: 'United Airlines', role: 'Senior Angular Developer' },
   {
     id: 'oktana',
-    bulletCount: 3,
-    techs: ['Angular', 'Node.js', 'Express', 'TypeScript', 'RxJS', 'Sequelize', 'PostgreSQL', 'MongoDB'],
+    company: 'Oktana Corporation',
+    client: 'WeightWatchers',
+    role: 'Full Stack Developer',
   },
-  {
-    id: 'softvision',
-    bulletCount: 1,
-    techs: ['Angular', 'TypeScript', 'RxJS', 'NgRx', 'Chart.js'],
-  },
-  {
-    id: 'globant',
-    bulletCount: 1,
-    techs: ['Angular', 'TypeScript', 'RxJS', 'AG Grid', 'Highcharts', 'Jasmine/Karma'],
-  },
-];
+  { id: 'education', company: 'Globant', client: 'Weld North Education', role: 'Web UI Developer' },
+  { id: 'softvision', company: 'Cognizant Softvision', client: '', role: 'Software Engineer' },
+  { id: 'globant', company: 'Globant', client: 'JPMorgan', role: 'Angular Developer' },
+] as const;

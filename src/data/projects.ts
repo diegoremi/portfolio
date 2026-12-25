@@ -1,29 +1,29 @@
-export interface ProjectItem {
-  id: string;
-  techs: string[];
-  githubUrl?: string;
-  liveUrl?: string;
-  featured?: boolean;
-  image?: string;
-}
-
-export const projects: ProjectItem[] = [
+export const projects = [
   {
     id: 'clave',
-    techs: ['Next.js', 'Prisma', 'NextAuth', 'Resend'],
-    featured: true,
-    image: '/clavedetuser.png',
-    liveUrl: 'https://www.clavedetuser.com/',
-  },
-  {
-    id: 'otraAppFutbol',
-    techs: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS'],
-    featured: true,
-    image: '/otraappdefutbol.png',
+    image: '/work/clave.webp',
+    width: 1340,
+    height: 672,
+    title: 'Clave de tu Ser',
+    techs: ['Next.js', 'TypeScript', 'PostgreSQL'],
+    url: 'https://www.clavedetuser.com/',
   },
   {
     id: 'aiMath',
-    techs: ['Angular', 'Anthropic API', 'OpenAI API'],
-    githubUrl: 'https://github.com/diegoremi/tesis_ai_math_app',
+    image: '/work/math.webp',
+    width: 1190,
+    height: 932,
+    title: 'AI Math Learning Platform',
+    techs: ['React', 'Python', 'FastAPI'],
+    url: 'https://github.com/diegoremi/tesis_ai_math_app',
   },
-];
+  {
+    id: 'builder',
+    image: '/work/angular.webp',
+    width: 1280,
+    height: 850,
+    title: 'Angular Form Builder',
+    techs: ['Angular', 'TypeScript', 'RxJS'],
+    url: 'https://github.com/diegoremi/angular-form-builder',
+  },
+] as const;

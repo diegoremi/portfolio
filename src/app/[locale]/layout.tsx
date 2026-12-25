@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono } from 'next/font/google';
+import localFont from 'next/font/local';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations } from 'next-intl/server';
 import { ThemeProvider } from 'next-themes';
@@ -6,20 +6,28 @@ import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import type { Metadata } from 'next';
 import { routing } from '@/i18n/routing';
-import { getTranslations as getT } from 'next-intl/server';
+import { notFound } from 'next/navigation';
 import { alternateLanguages, localeUrls, ogImage, siteUrl } from '@/lib/seo';
 import '../globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 
-const geistSans = Geist({
-  variable: '--font-geist-sans',
-  subsets: ['latin'],
+const bodyFont = localFont({
+  src: [
+    { path: '../fonts/dm-sans-latin-400-normal.woff2', weight: '400' },
+    { path: '../fonts/dm-sans-latin-700-normal.woff2', weight: '700' },
+  ],
+  variable: '--body-font',
 });
-
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
-  subsets: ['latin'],
+const displayFont = localFont({
+  src: '../fonts/space-grotesk-latin-700-normal.woff2',
+  weight: '700',
+  variable: '--display-font',
+});
+const monoFont = localFont({
+  src: '../fonts/dm-mono-latin-400-normal.woff2',
+  weight: '400',
+  variable: '--code-font',
 });
 
 export function generateStaticParams() {
@@ -89,7 +97,7 @@ export async function generateMetadata({
       locale: localeKey === 'es' ? 'es_ES' : localeKey === 'pt' ? 'pt_BR' : 'en_US',
       alternateLocale: ['en_US', 'es_ES', 'pt_BR'].filter(
         (ogLocale) =>
-          ogLocale !== (localeKey === 'es' ? 'es_ES' : localeKey === 'pt' ? 'pt_BR' : 'en_US')
+          ogLocale !== (localeKey === 'es' ? 'es_ES' : localeKey === 'pt' ? 'pt_BR' : 'en_US'),
       ),
       images: [ogImage],
     },
@@ -110,17 +118,19 @@ export default async function LocaleLayout({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  if (!routing.locales.some((value) => value === locale)) notFound();
   const messages = await getMessages();
-  const tNav = await getT({ locale, namespace: 'nav' });
+  const tNav = await getTranslations({ locale, namespace: 'nav' });
   const personJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: 'Diego Remicio',
-    jobTitle: 'Senior Angular and TypeScript Developer',
+    jobTitle: 'Senior Software Engineer',
     url: siteUrl,
     email: 'mailto:diego.remicio.dev@gmail.com',
     address: {
       '@type': 'PostalAddress',
+      addressLocality: 'Curitiba',
       addressCountry: 'BR',
     },
     knowsAbout: [
@@ -135,23 +145,20 @@ export default async function LocaleLayout({
       'Node.js',
       'LLM APIs',
     ],
-    sameAs: [
-      'https://www.linkedin.com/in/diego-remicio/',
-      'https://github.com/diegoremi',
-    ],
+    sameAs: ['https://www.linkedin.com/in/diego-remicio/', 'https://github.com/diegoremi'],
   };
 
   return (
     <html lang={locale} suppressHydrationWarning>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased bg-[var(--background)] text-[var(--foreground)]`}
-      >
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
+      <body className={`${bodyFont.variable} ${displayFont.variable} ${monoFont.variable}`}>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="dark"
+          enableSystem={false}
+          disableTransitionOnChange
+        >
           <NextIntlClientProvider locale={locale} messages={messages}>
-            <a
-              href="#main-content"
-              className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-sm focus:bg-[var(--accent)] focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white"
-            >
+            <a href="#main-content" className="skip">
               {tNav('skipToContent')}
             </a>
             <Navbar />
