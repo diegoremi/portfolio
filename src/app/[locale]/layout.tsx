@@ -8,6 +8,7 @@ import type { Metadata } from 'next';
 import { routing } from '@/i18n/routing';
 import { notFound } from 'next/navigation';
 import { alternateLanguages, localeUrls, ogImage, siteUrl } from '@/lib/seo';
+import { jobTitle, pageTitle } from '@/data/profile';
 import '../globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -48,13 +49,13 @@ export async function generateMetadata({
 
   return {
     metadataBase: new URL(siteUrl),
-    title: t('title'),
+    title: pageTitle,
     description: t('description'),
     keywords: [
       'Angular',
       'TypeScript',
-      'AI-Assisted Development',
-      'Senior Software Engineer',
+      'RxJS',
+      jobTitle,
       'Applied AI',
       'React',
       'Node.js',
@@ -93,7 +94,7 @@ export async function generateMetadata({
       apple: '/favicon/apple-touch-icon.png',
     },
     openGraph: {
-      title: t('title'),
+      title: pageTitle,
       description: t('description'),
       url: canonicalUrl,
       siteName: 'Diego Remicio',
@@ -107,7 +108,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: 'summary_large_image',
-      title: t('title'),
+      title: pageTitle,
       description: t('description'),
       images: [ogImage.url],
     },
@@ -129,7 +130,7 @@ export default async function LocaleLayout({
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: 'Diego Remicio',
-    jobTitle: 'Senior Software Engineer',
+    jobTitle,
     url: siteUrl,
     email: 'mailto:diego.remicio.dev@gmail.com',
     address: {

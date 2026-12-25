@@ -1,7 +1,6 @@
 {
   "metadata": {
-    "title": "Diego Remicio | Senior Software Engineer · IA aplicada",
-    "description": "Senior Software Engineer en Curitiba, Brasil. Una década desarrollando aplicaciones web con equipos internacionales. Angular, TypeScript, Node.js e IA aplicada a voz y atención al cliente."
+    "description": "Ingeniero de software en Curitiba, Brasil. Desarrollo aplicaciones web desde 2016, entre ellas herramientas de gestión de turnos y un tutor de portugués con IA."
   },
   "nav": {
     "about": "Sobre mí",
@@ -15,14 +14,12 @@
     "label": "Navegación principal"
   },
   "hero": {
-    "title": "Senior Software Engineer",
     "availability": "Abierto a trabajo remoto y reubicación",
-    "description": "Desarrollo aplicaciones web escalables y productos con IA. Combino una década de experiencia en frontend con desarrollo full stack, interfaces de voz en tiempo real y automatización.",
+    "description": "Desarrollo herramientas para gestionar los turnos de las tripulaciones de United Airlines. Mis proyectos incluyen un tutor de portugués por voz y una bandeja compartida de WhatsApp para equipos de soporte.",
     "work": "Ver proyectos",
     "downloadCV": "Descargar CV",
     "play": "Reanudar animaciones",
-    "pause": "Pausar animaciones",
-    "focus": "IA aplicada"
+    "pause": "Pausar animaciones"
   },
   "projects": {
     "title": "Proyectos destacados",
@@ -56,39 +53,71 @@
   "experience": {
     "title": "Experiencia",
     "taller": {
-      "date": "May 2023 – Actualidad",
-      "summary": "Modernizo las herramientas de gestión de turnos de United Airlines. Implementé la autenticación compartida en cinco módulos de Angular, los controles de ordenamiento y varios de los 28 tipos de filtro para buscar viajes que intercambiar."
+      "date": "may 2023 – actualidad",
+      "summary": "Participo en la migración de pantallas de gestión de turnos de Angular 8 y 9 a Angular 20. Mis cambios abarcan al menos seis repositorios. Implementé la autenticación en cinco módulos, el ordenamiento y varios de los 28 tipos de filtro para intercambiar vuelos."
     },
     "oktana": {
-      "date": "Jun 2021 – Abr 2023",
+      "date": "jun 2021 – abr 2023",
       "summary": "Desarrollé funcionalidades del CRM de atención al cliente de WeightWatchers, desde las pantallas en Angular hasta las API con Node.js y Express."
     },
     "education": {
-      "date": "Ago 2020 – Feb 2021",
+      "date": "ago 2020 – feb 2021",
       "summary": "Participé en la migración de una plataforma educativa de Angular a React e integré GraphQL con Apollo Client."
     },
     "softvision": {
-      "date": "Ago 2019 – Ago 2020",
-      "summary": "Trabajé en visualización de datos y gestión de estado con Angular, RxJS y NgRx. También acompañé a tres desarrolladores frontend como mentor."
+      "date": "ago 2019 – ago 2020",
+      "summary": "Fui mentor de tres desarrolladores junior e introduje NgRx para rastrear los cambios en la matriz de indicadores de una aplicación Angular."
     },
     "globant": {
-      "date": "May 2018 – Ago 2019",
-      "summary": "Mi primer proyecto con Angular fue la migración de calculadoras financieras de JPMorgan desde ActionScript, con tablas y gráficos interactivos."
+      "date": "may 2018 – ago 2019",
+      "summary": "Migré calculadoras financieras de ActionScript a Angular, creé tablas y gráficos interactivos y mantuve la cobertura de pruebas unitarias por encima del 85 %."
+    },
+    "psf": {
+      "date": "nov 2017 – abr 2018",
+      "summary": "Desarrollé con React Native la interfaz de iOS de una aplicación educativa para niños."
+    },
+    "wunderman": {
+      "date": "abr 2016 – may 2017",
+      "summary": "Creé landing pages y correos de marketing para Movistar Perú y actualicé la interfaz de su CRM."
     }
   },
   "about": {
     "title": "Sobre mí",
-    "p1": "Soy ingeniero de software y vivo en Curitiba, Brasil. Empecé a desarrollar sitios web en Wunderman en 2016. Desde entonces he trabajado con equipos internacionales en aviación, finanzas y educación.",
-    "p2": "Me especializo en Angular, TypeScript y RxJS. Me gusta convertir reglas de negocio complejas en interfaces fáciles de usar. También he desarrollado servicios backend con Node.js.",
-    "p3": "Uso Claude Code con Azure DevOps y Chrome DevTools mediante MCP para planificar cambios e investigar errores. En mis proyectos la he usado para crear un tutor de portugués por voz y explorar cómo un asistente de chat puede responder consultas de clientes."
+    "p1": "Soy ingeniero de software y vivo en Curitiba, Brasil. Empecé a desarrollar aplicaciones web en Wunderman en 2016 y usé Angular por primera vez en Globant en 2018.",
+    "p2": "Me especializo en Angular, TypeScript y RxJS. En Taller desarrollo herramientas para que las tripulaciones gestionen sus horarios e intercambien vuelos. En Oktana trabajé en las API de Node.js para WeightWatchers.",
+    "p3": "Uso Claude Code con Azure DevOps y Chrome DevTools mediante MCP para investigar errores y validar correcciones. En mis proyectos de IA he trabajado con Gemini Live para conversaciones de voz en tiempo real y con DeepSeek para una demo de chat web.",
+    "background": "Educación, credenciales e idiomas",
+    "upn": {
+      "name": "Universidad Privada del Norte",
+      "date": "ago 2021 – dic 2025",
+      "description": "Bachiller en Ingeniería de Sistemas Computacionales"
+    },
+    "cibertec": {
+      "name": "CIBERTEC",
+      "date": "2013 – 2016",
+      "description": "Computación e Informática"
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "date": "dic 2026",
+      "description": "Claude Platform 101, Introduction to subagents, Claude Code in Action, Claude Code 101"
+    },
+    "databricks": {
+      "name": "Databricks",
+      "date": "oct 2026",
+      "description": "Academy Accreditation - Databricks Fundamentals"
+    },
+    "languages": "Idiomas",
+    "proficiency": "Español (nativo), inglés (competencia profesional completa), portugués (competencia básica profesional)"
   },
   "skills": {
     "title": "Tecnologías",
     "frontend": "Frontend",
     "backend": "Backend",
+    "appliedAI": "IA aplicada",
+    "testing": "Pruebas y autenticación",
     "performance": "Rendimiento",
-    "aiLlm": "Herramientas",
-    "appliedAI": "IA aplicada"
+    "tools": "Herramientas"
   },
   "services": {
     "title": "Cómo puedo ayudar",

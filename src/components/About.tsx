@@ -1,3 +1,4 @@
+import { Icon } from './Icons';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 
@@ -14,6 +15,27 @@ export default function About() {
         <p>{t('p1')}</p>
         <p>{t('p2')}</p>
         <p>{t('p3')}</p>
+        <details>
+          <summary>
+            {t('background')}
+            <Icon name="chevron" />
+          </summary>
+          <dl>
+            {(['upn', 'cibertec', 'anthropic', 'databricks'] as const).map((id) => (
+              <div key={id}>
+                <dt>
+                  {t(id + '.name')}
+                  <span>{t(id + '.date')}</span>
+                </dt>
+                <dd>{t(id + '.description')}</dd>
+              </div>
+            ))}
+            <div>
+              <dt>{t('languages')}</dt>
+              <dd>{t('proficiency')}</dd>
+            </div>
+          </dl>
+        </details>
       </div>
     </section>
   );

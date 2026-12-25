@@ -1,7 +1,6 @@
 {
   "metadata": {
-    "title": "Diego Remicio | Senior Software Engineer · Applied AI",
-    "description": "Senior Software Engineer in Curitiba, Brazil. A decade building web applications with international teams. Angular, TypeScript, Node.js and applied AI for voice and customer support."
+    "description": "Software engineer based in Curitiba, Brazil. Building web applications since 2016, from airline scheduling tools to a real-time AI voice tutor for Brazilian Portuguese."
   },
   "nav": {
     "about": "About",
@@ -15,14 +14,12 @@
     "label": "Main navigation"
   },
   "hero": {
-    "title": "Senior Software Engineer",
     "availability": "Open to remote work & relocation",
-    "description": "I build scalable web applications and AI-powered products, combining a decade of frontend engineering experience with real-time voice interfaces, intelligent automation and full-stack development.",
+    "description": "I build crew scheduling tools for United Airlines. In my own projects, I’ve built a voice tutor for Brazilian Portuguese and a shared WhatsApp inbox for support teams.",
     "work": "View projects",
     "downloadCV": "Download CV",
     "play": "Play animations",
-    "pause": "Pause animations",
-    "focus": "Applied AI"
+    "pause": "Pause animations"
   },
   "projects": {
     "title": "Selected projects",
@@ -57,7 +54,7 @@
     "title": "Experience",
     "taller": {
       "date": "May 2023 – Present",
-      "summary": "I modernize crew scheduling tools for United Airlines. I built shared authentication across five Angular modules and developed sorting controls and several of the 28 filter types crews use to find trips to trade."
+      "summary": "I help migrate crew scheduling screens from Angular 8 and 9 to Angular 20. My changes span at least six repositories. I also built shared authentication for five modules and implemented sorting and several of the 28 trip filters."
     },
     "oktana": {
       "date": "Jun 2021 – Apr 2023",
@@ -69,26 +66,58 @@
     },
     "softvision": {
       "date": "Aug 2019 – Aug 2020",
-      "summary": "I worked on data visualization and state management with Angular, RxJS and NgRx, and mentored three frontend engineers."
+      "summary": "I mentored three junior engineers and introduced NgRx to track changes to an Angular application’s KPI matrix."
     },
     "globant": {
       "date": "May 2018 – Aug 2019",
-      "summary": "My first Angular project was migrating financial calculators from ActionScript for JPMorgan, including interactive tables and charts."
+      "summary": "I migrated financial calculators from ActionScript to Angular, built interactive tables and charts, and maintained unit test coverage above 85%."
+    },
+    "psf": {
+      "date": "Nov 2017 – Apr 2018",
+      "summary": "Used React Native to build the iOS interface for a children’s learning app."
+    },
+    "wunderman": {
+      "date": "Apr 2016 – May 2017",
+      "summary": "Built landing pages and marketing emails for Movistar Peru and updated its CRM interface."
     }
   },
   "about": {
     "title": "About me",
-    "p1": "I’m a software engineer based in Curitiba, Brazil. I started building websites at Wunderman in 2016. Since then, I’ve worked with international teams in aviation, finance and education.",
-    "p2": "I specialize in Angular, TypeScript and RxJS. I like turning complex business rules into interfaces that are easy to use. I’ve also built backend services with Node.js.",
-    "p3": "I use Claude Code with Azure DevOps and Chrome DevTools via MCP to plan changes and debug applications. In my own projects I’ve used it to build a voice tutor for Brazilian Portuguese and to test how a chat assistant can answer customer questions."
+    "p1": "I’m a software engineer based in Curitiba, Brazil. I started building web applications at Wunderman in 2016 and first used Angular in 2018 at Globant.",
+    "p2": "I specialize in Angular, TypeScript and RxJS. At Taller, I build tools for airline crews to manage schedules and trade trips. At Oktana, I worked on Node.js APIs for WeightWatchers.",
+    "p3": "I use Claude Code with Azure DevOps and Chrome DevTools via MCP to investigate bugs and verify fixes. My own work with AI includes real-time voice conversations with Gemini Live and a web chat demo with DeepSeek.",
+    "background": "Education, credentials and languages",
+    "upn": {
+      "name": "Universidad Privada del Norte",
+      "date": "Aug 2021 – Dec 2025",
+      "description": "Bachelor of Engineering in Computer Systems Engineering"
+    },
+    "cibertec": {
+      "name": "CIBERTEC",
+      "date": "2013 – 2016",
+      "description": "Computer Programming"
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "date": "Dec 2026",
+      "description": "Claude Platform 101, Introduction to subagents, Claude Code in Action, Claude Code 101"
+    },
+    "databricks": {
+      "name": "Databricks",
+      "date": "Oct 2026",
+      "description": "Academy Accreditation - Databricks Fundamentals"
+    },
+    "languages": "Languages",
+    "proficiency": "Spanish (native), English (full professional proficiency), Portuguese (limited working proficiency)"
   },
   "skills": {
     "title": "Toolkit",
     "frontend": "Frontend",
     "backend": "Backend",
+    "appliedAI": "Applied AI",
+    "testing": "Testing and authentication",
     "performance": "Performance",
-    "aiLlm": "Developer tools",
-    "appliedAI": "Applied AI"
+    "tools": "Developer tools"
   },
   "services": {
     "title": "How I can help",
