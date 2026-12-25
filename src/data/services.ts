@@ -1,5 +1,6 @@
 export const services = [
   'angularArchitecture',
+  'appliedAI',
   'enterpriseUi',
   'authFlows',
   'componentLibraries',

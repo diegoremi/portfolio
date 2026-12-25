@@ -1,37 +1,37 @@
 'use client';
 
-import { useLocale } from 'next-intl';
-import { useRouter, usePathname, type Locale } from '@/i18n/routing';
+import { useLocale, useTranslations } from 'next-intl';
+import { routing, type Locale, usePathname, useRouter } from '@/i18n/routing';
+import { Icon } from './Icons';
 
-const locales: Locale[] = ['en', 'es', 'pt'];
+const languages = { en: 'English', es: 'Español', pt: 'Português' };
 
 export default function LanguageSwitcher() {
-  const current = useLocale();
+  const locale = useLocale();
+  const t = useTranslations('nav');
   const router = useRouter();
-  const pathname = usePathname();
-
-  function switchLocale(locale: Locale) {
-    router.replace(pathname, { locale });
-  }
+  const path = usePathname();
 
   return (
-    <div className="flex items-center gap-1 font-mono text-xs" role="group" aria-label="Language">
-      {locales.map((l, i) => (
-        <span key={l} className="flex items-center">
-          {i > 0 && <span className="mx-0.5 text-[var(--border)]">/</span>}
-          <button
-            onClick={() => switchLocale(l)}
-            className={`rounded px-2.5 py-2 transition-colors ${
-              current === l
-                ? 'text-[var(--accent)] font-semibold'
-                : 'text-[var(--muted)] hover:text-[var(--foreground)]'
-            }`}
-            aria-current={current === l ? 'true' : undefined}
-          >
-            {l.toUpperCase()}
-          </button>
-        </span>
-      ))}
-    </div>
+    <label className="language">
+      <span aria-hidden="true">{locale.toUpperCase()}</span>
+      <Icon name="chevron" size={14} />
+      <select
+        value={locale}
+        aria-label={t('language')}
+        onChange={(event) =>
+          router.replace(path + window.location.hash, {
+            locale: event.target.value as Locale,
+            scroll: false,
+          })
+        }
+      >
+        {routing.locales.map((l) => (
+          <option value={l} lang={l} key={l}>
+            {languages[l]}
+          </option>
+        ))}
+      </select>
+    </label>
   );
 }

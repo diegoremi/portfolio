@@ -1,146 +1,136 @@
 {
   "metadata": {
-    "title": "Diego Remicio | Desenvolvedor Angular Senior e TypeScript no Brasil",
-    "description": "Desenvolvedor Angular Senior e TypeScript com mais de 9 anos de experi\u00eancia criando aplica\u00e7\u00f5es enterprise para United Airlines, JPMorgan e WeightWatchers. Dispon\u00edvel remoto, contrato ou full-time."
+    "title": "Diego Remicio | Senior Software Engineer · IA aplicada",
+    "description": "Senior Software Engineer em Curitiba, Brasil. Uma década de desenvolvimento web com equipes internacionais. Angular, TypeScript, Node.js e IA aplicada a voz e atendimento ao cliente."
   },
   "nav": {
     "about": "Sobre",
-    "experience": "Experi\u00eancia",
-    "skills": "Habilidades",
-    "services": "Servi\u00e7os",
+    "experience": "Experiência",
     "projects": "Projetos",
     "contact": "Contato",
-    "downloadCV": "CV",
     "openMenu": "Abrir menu",
     "closeMenu": "Fechar menu",
-    "skipToContent": "Ir para o conte\u00fado"
+    "skipToContent": "Ir para o conteúdo",
+    "language": "Idioma",
+    "label": "Navegação principal"
   },
   "hero": {
-    "name": "Diego Remicio",
-    "title": "Desenvolvedor Angular Senior e TypeScript baseado no Brasil",
-    "description": "Ajudo times enterprise a construir aplica\u00e7\u00f5es Angular escal\u00e1veis, fluxos de autentica\u00e7\u00e3o, bibliotecas de componentes compartilhadas e UIs de alta performance.",
-    "location": "Baseado no Brasil (UTC\u22123) \u00b7 Nacional peruano \u00b7 Aberto a reloca\u00e7\u00e3o",
-    "availability": "Dispon\u00edvel para contrato e tempo integral \u00b7 Remoto ou presencial \u00b7 Sobreposi\u00e7\u00e3o de fuso US/EU",
+    "title": "Senior Software Engineer",
+    "availability": "Aberto a trabalho remoto e realocação",
+    "description": "Desenvolvo aplicações web escaláveis e produtos com IA. Combino uma década de experiência em frontend com desenvolvimento full stack, interfaces de voz em tempo real e automação.",
+    "work": "Ver projetos",
     "downloadCV": "Baixar CV",
-    "getInTouch": "Dispon\u00edvel para roles Angular/TypeScript",
-    "workAuthTitle": "Disponibilidade",
-    "workAuthText": "Baseado em S\u00e3o Paulo, Brasil. Dispon\u00edvel para trabalho remoto global com sobreposi\u00e7\u00e3o de fuso hor\u00e1rio US/EU. Nacional peruano com documenta\u00e7\u00e3o regularizada no Brasil (CRNM)."
+    "play": "Retomar animações",
+    "pause": "Pausar animações",
+    "focus": "IA aplicada"
   },
-  "about": {
-    "title": "Sobre mim \u2014 Desenvolvedor Angular Senior",
-    "p1": "Sou um desenvolvedor Senior Angular/TypeScript com mais de 9 anos de experi\u00eancia em aplica\u00e7\u00f5es web de n\u00edvel empresarial. Trabalhei em plataformas de opera\u00e7\u00f5es de pilotos na United Airlines, ferramentas financeiras no JPMorgan e sistemas CRM no WeightWatchers \u2014 sempre focado em arquitetura de autentica\u00e7\u00e3o (OAuth/OIDC), performance de UI em escala e bibliotecas de componentes compartilhados para m\u00faltiplas equipes.",
-    "p2": "Acelero entregas atrav\u00e9s de desenvolvimento assistido por IA (Claude Code, Cursor, Copilot), mantendo o julgamento arquitet\u00f4nico que ferramentas de IA n\u00e3o conseguem substituir. Meu projeto de tese integrou APIs de LLM em uma plataforma educacional com prompts controlados e feature flags para testes A/B.",
-    "p3": "Atualmente baseado em S\u00e3o Paulo, Brasil. Trilingue: espanhol (nativo), ingl\u00eas (avan\u00e7ado), portugu\u00eas (profissional).",
-    "photoAlt": "Diego Remicio, Desenvolvedor Senior Angular/TypeScript"
+  "projects": {
+    "title": "Projetos em destaque",
+    "location": "Curitiba, Brasil · UTC−3",
+    "preview": "Ver detalhes de {title}",
+    "close": "Fechar prévia",
+    "visit": "Visitar site",
+    "play": "Reproduzir demonstração de {title}",
+    "read": "Estudo de caso de {title}",
+    "sample": "Projeto privado · Demonstração sem áudio com conversas fictícias.",
+    "tutor": {
+      "type": "IA de voz em tempo real",
+      "description": "Prática de conversação em português brasileiro com correções em espanhol.",
+      "alt": "Um aluno consulta a correção “dois pães de queijo” e revisa outra conversa no histórico.",
+      "detail": "Quando me mudei do Peru para Curitiba, queria praticar português sem parar a cada erro. Criei um tutor de voz com Gemini Live e WebSockets que se adapta ao meu nível e aceita interrupções. O FastAPI salva cada fala e as correções são processadas à parte. Depois da chamada, posso rever cada frase e ler a explicação em espanhol."
+    },
+    "ludia": {
+      "type": "Atendimento · MVP",
+      "description": "Uma caixa de entrada do WhatsApp em que a equipe pode assumir conversas automáticas.",
+      "alt": "Uma cliente pergunta sobre a instalação. Uma atendente assume a conversa, consulta o histórico e responde.",
+      "detail": "Testei duas formas de atender clientes. A demonstração web usa o DeepSeek para perguntas abertas. No MVP do WhatsApp, as respostas sobre planos e preços seguem regras explícitas e usam informações aprovadas por cada empresa. Quando o cliente precisa falar com alguém, um atendente assume a conversa com todo o histórico. O sistema registra cada transferência."
+    },
+    "clave": {
+      "type": "Freelance",
+      "description": "Calculadora de numerologia e agendamento online para uma consultora.",
+      "alt": "Página inicial de Clave de tu Ser com acesso à calculadora de numerologia.",
+      "detail": "Minha cliente fazia os cálculos de numerologia no Excel. Converti a lógica em VBA em uma calculadora web e criei um sistema de agendamento. Os clientes escolhem um horário e recebem a confirmação por e-mail. Ela gerencia a disponibilidade e as consultas em um calendário privado."
+    },
+    "fullSize": "Abrir captura completa"
   },
   "experience": {
-    "title": "Experi\u00eancia enterprise em Angular, TypeScript e Frontend Architecture",
+    "title": "Experiência",
     "taller": {
-      "role": "Desenvolvedor Angular Senior",
-      "company": "Taller Technologies \u2192 United Airlines",
-      "date": "Abr 2023 \u2013 Presente",
-      "location": "Remoto",
-      "bullet1": "Arquitetura de biblioteca de componentes Angular compartilhada entre 3 m\u00f3dulos de plataforma para 7\u20139 engenheiros, eliminando c\u00f3digo UI duplicado",
-      "bullet2": "Entrega da UI de Trip Trade com 28 tipos de crit\u00e9rios de filtro e regras de neg\u00f3cio rigorosas por tipo de piloto (Lineholder/RSV)",
-      "bullet3": "Implementa\u00e7\u00e3o completa de OAuth/OIDC para Oracle Access Manager: servi\u00e7o de auth, guards, interceptor, renova\u00e7\u00e3o silenciosa",
-      "bullet4": "Melhoria da responsividade da UI para datasets de 7+ p\u00e1ginas usando OnPush, lazy loading, cache e virtual scroll",
-      "bullet5": "Redu\u00e7\u00e3o do onboarding de desenvolvedores de ~7 para ~5 dias via documenta\u00e7\u00e3o de componentes auto-publicada"
-    },
-    "freelance": {
-      "role": "Desenvolvedor Frontend / Full Stack",
-      "company": "Freelance",
-      "date": "2024 \u2013 2025",
-      "location": "",
-      "bullet1": "Outra App de Futebol \u2014 Aplica\u00e7\u00e3o web Next.js + TypeScript para acompanhar partidas, times e competi\u00e7\u00f5es",
-      "bullet2": "Clave de tu Ser \u2014 Plataforma Next.js + Prisma + NextAuth; admin CRUD de reservas; e-mails transacionais (Resend)"
+      "date": "Mai 2023 – Presente",
+      "summary": "Modernizo ferramentas de gestão de escalas da United Airlines. Implementei a autenticação compartilhada em cinco módulos Angular, os controles de ordenação e vários dos 28 tipos de filtro usados na busca de viagens para troca."
     },
     "oktana": {
-      "role": "Desenvolvedor Full Stack",
-      "company": "Oktana \u2192 WeightWatchers",
-      "date": "Jun 2021 \u2013 Mar 2023",
-      "location": "Lima, Peru",
-      "bullet1": "Implementa\u00e7\u00e3o de funcionalidades CRM end-to-end no frontend Angular e servi\u00e7os Node/Express",
-      "bullet2": "Resolu\u00e7\u00e3o de bug intermitente de assinatura via estrat\u00e9gia de retry RxJS, reduzindo a incid\u00eancia a quase zero",
-      "bullet3": "Fortalecimento da confiabilidade atrav\u00e9s de padr\u00f5es aprimorados de TypeScript/RxJS e integra\u00e7\u00f5es de BD"
+      "date": "Jun 2021 – Abr 2023",
+      "summary": "Desenvolvi funcionalidades para o CRM da equipe de atendimento da WeightWatchers, das telas em Angular às APIs em Node.js e Express."
+    },
+    "education": {
+      "date": "Ago 2020 – Fev 2021",
+      "summary": "Participei da migração de uma plataforma de ensino de Angular para React e integrei GraphQL com Apollo Client."
     },
     "softvision": {
-      "role": "Desenvolvedor Front End \u00b7 L\u00edder de Pod",
-      "company": "Softvision",
-      "date": "Ago 2019 \u2013 Ago 2020",
-      "location": "",
-      "bullet1": "Lideran\u00e7a de pod FE, mentoria de 3 juniors. Entrega de gerenciamento de estado MVP com RxJS, introdu\u00e7\u00e3o de NgRx para matriz de KPIs"
+      "date": "Ago 2019 – Ago 2020",
+      "summary": "Trabalhei com visualização de dados e gerenciamento de estado em Angular, RxJS e NgRx. Também fui mentor de três desenvolvedores frontend."
     },
     "globant": {
-      "role": "Desenvolvedor Web UI",
-      "company": "Globant \u2192 JPMorgan",
-      "date": "Mai 2018 \u2013 Ago 2019",
-      "location": "",
-      "bullet1": "Migra\u00e7\u00e3o de interfaces de calculadoras financeiras (ActionScript \u2192 Angular) com paridade pixel-perfect. >85% de cobertura de testes."
+      "date": "Mai 2018 – Ago 2019",
+      "summary": "Meu primeiro projeto em Angular foi a migração de calculadoras financeiras do JPMorgan de ActionScript para Angular, com tabelas e gráficos interativos."
     }
   },
+  "about": {
+    "title": "Sobre mim",
+    "p1": "Sou engenheiro de software e moro em Curitiba, Brasil. Comecei a desenvolver sites na Wunderman em 2016. Desde então, trabalhei com equipes internacionais de aviação, finanças e educação.",
+    "p2": "Minha especialidade é o desenvolvimento com Angular, TypeScript e RxJS. Gosto de transformar regras de negócio complexas em interfaces fáceis de usar. Também desenvolvi serviços de backend com Node.js.",
+    "p3": "Uso o Claude Code com Azure DevOps e Chrome DevTools via MCP para planejar alterações e investigar erros. Nos meus projetos, usei IA para criar um tutor de português por voz e testar como um assistente virtual pode responder às dúvidas dos clientes."
+  },
   "skills": {
-    "title": "Habilidades t\u00e9cnicas: Angular, TypeScript, RxJS, Auth, Performance e IA",
+    "title": "Tecnologias",
     "frontend": "Frontend",
     "backend": "Backend",
-    "authInfra": "Auth e Infraestrutura",
-    "performance": "Performance",
-    "aiLlm": "IA e LLM"
+    "performance": "Desempenho",
+    "aiLlm": "Ferramentas",
+    "appliedAI": "IA aplicada"
   },
   "services": {
-    "title": "Servi\u00e7os: como posso ajudar",
-    "description": "Suporte focado para times frontend enterprise que precisam de entrega Angular confi\u00e1vel, arquitetura limpa e performance de UI mensur\u00e1vel.",
+    "title": "Como posso ajudar",
     "items": {
       "angularArchitecture": {
         "title": "Arquitetura frontend Angular",
-        "description": "Desenho de m\u00f3dulos Angular escal\u00e1veis, limites de estado e padr\u00f5es TypeScript sustent\u00e1veis."
+        "description": "Desenho de módulos Angular escaláveis, limites de estado e padrões TypeScript sustentáveis."
       },
       "enterpriseUi": {
-        "title": "Desenvolvimento UI enterprise",
-        "description": "Constru\u00e7\u00e3o de interfaces de produ\u00e7\u00e3o para fluxos complexos, telas com muitos dados e plataformas multi-time."
+        "title": "Interfaces corporativas",
+        "description": "Criação de interfaces para fluxos complexos, tabelas com muitos dados e painéis interativos."
       },
       "authFlows": {
-        "title": "Fluxos de autentica\u00e7\u00e3o OAuth/OIDC",
-        "description": "Implementa\u00e7\u00e3o de autentica\u00e7\u00e3o segura, guards, interceptors e renova\u00e7\u00e3o de tokens."
+        "title": "Fluxos de autenticação OAuth/OIDC",
+        "description": "Implementação de autenticação segura, guards, interceptors e renovação de tokens."
       },
       "componentLibraries": {
         "title": "Bibliotecas de componentes e design systems",
-        "description": "Cria\u00e7\u00e3o de bases UI compartilhadas que reduzem duplica\u00e7\u00e3o e melhoram a consist\u00eancia da entrega."
+        "description": "Criação de bases UI compartilhadas que reduzem duplicação e melhoram a consistência da entrega."
       },
       "performance": {
-        "title": "Otimiza\u00e7\u00e3o de performance frontend",
-        "description": "Melhoria de responsividade com OnPush, lazy loading, cache, virtual scroll e ajuste de renderiza\u00e7\u00e3o."
+        "title": "Otimização de performance frontend",
+        "description": "Melhoria de responsividade com OnPush, lazy loading, cache, virtual scroll e ajuste de renderização."
       },
       "aiWorkflows": {
         "title": "Fluxos de desenvolvimento assistidos por IA",
-        "description": "Uso de ferramentas LLM para acelerar entregas mantendo claros os padr\u00f5es de arquitetura, testes e review."
+        "description": "Uso de Claude Code e Chrome DevTools para investigar erros, comparar o comportamento da aplicação com os requisitos e validar correções."
+      },
+      "appliedAI": {
+        "title": "Interfaces de voz e chat",
+        "description": "Desenvolvo interfaces de voz e chat em tempo real, da transmissão de áudio e transcrição às respostas automáticas e à transferência para um atendente."
       }
     }
   },
-  "projects": {
-    "title": "Projetos full-stack e frontend",
-    "featured": "Destaque",
-    "freelanceWork": "Freelance",
-    "otherProjects": "Outros Projetos",
-    "clave": {
-      "title": "Clave de tu Ser",
-      "description": "Plataforma full-stack de reservas para uma consultoria de numerologia. Desenvolvida com Next.js 14, Prisma ORM e NextAuth para autentica\u00e7\u00e3o segura do admin. Inclui e-mails transacionais automatizados via Resend, CRUD de agendamentos com integra\u00e7\u00e3o de calend\u00e1rio e fluxo de reservas responsivo para o cliente."
-    },
-    "otraAppFutbol": {
-      "title": "Outra App de Futebol",
-      "description": "Aplica\u00e7\u00e3o web para acompanhar partidas, times e competi\u00e7\u00f5es de futebol com uma experi\u00eancia r\u00e1pida, clara e responsiva. O projeto prioriza uma interface simples, navega\u00e7\u00e3o intuitiva e apresenta\u00e7\u00e3o organizada de informa\u00e7\u00f5es esportivas."
-    },
-    "aiMath": {
-      "title": "Plataforma de Aprendizado Matem\u00e1tico com IA",
-      "description": "Aplica\u00e7\u00e3o Angular integrando APIs da Claude/GPT para exerc\u00edcios matem\u00e1ticos adaptativos com comportamento LLM controlado. IA com feature flags para design de estudo A/B \u2014 padr\u00f5es de produ\u00e7\u00e3o incluindo tratamento de erros, rate limiting e valida\u00e7\u00e3o de respostas."
-    }
-  },
   "contact": {
-    "title": "Dispon\u00edvel para roles remotos Angular e TypeScript",
-    "description": "Aberto a roles remotos, contrato ou full-time com times que precisam de suporte senior em Angular, TypeScript e arquitetura frontend no fuso hor\u00e1rio da Am\u00e9rica Latina.",
+    "title": "Entre em contato",
+    "description": "Moro em Curitiba, Brasil (UTC−3). Tenho interesse em trabalho remoto com equipes internacionais e em me mudar para a Alemanha, os Países Baixos ou o Reino Unido.",
     "email": "diego.remicio.dev@gmail.com"
   },
   "footer": {
-    "copyright": "\u00a9 {year} Diego Remicio \u00b7 Feito com Next.js"
+    "copyright": "© {year} Diego Remicio · Feito com Next.js",
+    "top": "Voltar ao início"
   },
   "theme": {
     "light": "Mudar para modo claro",

@@ -19,6 +19,6 @@ export const ogImage = {
   url: `${siteUrl}/foto_diego_2026.jpeg`,
   width: 1106,
   height: 1304,
-  alt: 'Diego Remicio, Senior Angular and TypeScript Developer',
+  alt: 'Diego Remicio, Senior Software Engineer',
 };
 

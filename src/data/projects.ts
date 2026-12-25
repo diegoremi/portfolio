@@ -1,29 +1,31 @@
-export interface ProjectItem {
-  id: string;
-  techs: string[];
-  githubUrl?: string;
-  liveUrl?: string;
-  featured?: boolean;
-  image?: string;
-}
-
-export const projects: ProjectItem[] = [
+export const projects = [
+  {
+    id: 'tutor',
+    title: 'Portuguese AI Tutor',
+    techs: ['React', 'Python', 'FastAPI', 'Gemini Live'],
+    image: '/work/tutor.webp',
+    width: 1140,
+    height: 800,
+    video: '/work/tutor.mp4',
+    duration: '0:12',
+  },
+  {
+    id: 'ludia',
+    title: 'LUDIA Chat',
+    techs: ['TypeScript', 'React', 'Cloudflare\u00a0Workers', 'PostgreSQL'],
+    image: '/work/ludia.webp',
+    width: 1140,
+    height: 800,
+    video: '/work/ludia.mp4',
+    duration: '0:13',
+  },
   {
     id: 'clave',
-    techs: ['Next.js', 'Prisma', 'NextAuth', 'Resend'],
-    featured: true,
-    image: '/clavedetuser.png',
-    liveUrl: 'https://www.clavedetuser.com/',
+    title: 'Clave de tu Ser',
+    techs: ['Next.js', 'TypeScript', 'PostgreSQL'],
+    image: '/work/clave.webp',
+    width: 1340,
+    height: 672,
+    url: 'https://www.clavedetuser.com/',
   },
-  {
-    id: 'otraAppFutbol',
-    techs: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS'],
-    featured: true,
-    image: '/otraappdefutbol.png',
-  },
-  {
-    id: 'aiMath',
-    techs: ['Angular', 'Anthropic API', 'OpenAI API'],
-    githubUrl: 'https://github.com/diegoremi/tesis_ai_math_app',
-  },
-];
+] as const;

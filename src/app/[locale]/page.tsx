@@ -1,34 +1,23 @@
 import Hero from '@/components/Hero';
-import About from '@/components/About';
+import Projects from '@/components/Projects';
 import Experience from '@/components/Experience';
+import About from '@/components/About';
 import Skills from '@/components/Skills';
 import Services from '@/components/Services';
-import Projects from '@/components/Projects';
 import Contact from '@/components/Contact';
-import ScrollReveal from '@/components/ScrollReveal';
 
 export default function HomePage() {
   return (
     <>
       <Hero />
-      <ScrollReveal>
-        <About />
-      </ScrollReveal>
-      <ScrollReveal delay={80}>
-        <Experience />
-      </ScrollReveal>
-      <ScrollReveal delay={80}>
-        <Skills />
-      </ScrollReveal>
-      <ScrollReveal delay={80}>
-        <Services />
-      </ScrollReveal>
-      <ScrollReveal delay={80}>
+      <div className="wrap">
         <Projects />
-      </ScrollReveal>
-      <ScrollReveal delay={80}>
+        <Experience />
+        <About />
+        <Skills />
+        <Services />
         <Contact />
-      </ScrollReveal>
+      </div>
     </>
   );
 }
