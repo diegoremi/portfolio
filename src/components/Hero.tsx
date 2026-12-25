@@ -10,7 +10,9 @@ export default function Hero() {
       <div className="wrap intro">
         <p className="status">{t('availability')}</p>
         <h1 id="name">Diego Remicio</h1>
-        <p className="role">{t('title')}</p>
+        <p className="role">
+          {t('title')} <span>· {t('focus')}</span>
+        </p>
         <p className="summary">{t('description')}</p>
         <div className="actions">
           <a className="btn primary" href="#projects">

@@ -20,7 +20,7 @@ Personal portfolio built with Next.js 15 and React 19. The Atardecer design uses
 - SVG and CSS animation with a pause button, offscreen suspension and a static `prefers-reduced-motion` variant
 - Hash-based navigation with URL sync (`/#about`, `/#experience`, etc.)
 - Responsive navigation. The header language selects the CV in the hero.
-- Each project opens a native dialog with its screenshot and implementation details. Clave de tu Ser links to the live site. The two AI projects offer full-size images without linking to private repositories.
+- The first two thumbnails play silent demos. Their titles open the case studies with playback paused. The first two dialogs link to the full screenshots. The Clave de tu Ser card opens its screenshot with a link to the public site.
 - Accessible: semantic HTML, focus rings, keyboard navigable
 
 ## Sections
@@ -73,10 +73,11 @@ Deployed on [Vercel](https://vercel.com). Push to `master` triggers automatic de
 
 Private project. All rights reserved.
 
+## Updating project media
 
-## Updating screenshots
+Keep WebP dimensions and MP4 durations in sync with `src/data/projects.ts`. Record the original frontends locally with fictional data and simulated API responses, without connecting user accounts, microphones, external messaging or model providers. The tutor shows post-call corrections and history. LUDIA shows a WhatsApp handoff from automatic replies to an agent. The separate web demo uses DeepSeek. Clave de tu Ser uses a capture of the public homepage.
 
-Keep the WebP assets in `public/work` and their dimensions in `src/data/projects.ts` in sync. Clave de tu Ser uses the existing public homepage capture without the browser toolbar. LUDIA Chat shows a WhatsApp support conversation after a human agent has taken over. Local Portuguese Tutor shows a practice session with a correction expanded. Capture both frontends locally with synthetic fixtures only. Never include real users, conversations, credentials or links to private source code.
+Encode silent H.264 video with fast start, keep a matching WebP poster and describe each sequence in all three locales. The player uses native controls and resets on close. No source from private apps or test accounts belongs in this repository.
 
 ## Preview checks
 

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "Diego Remicio | Senior Software Engineer · Angular & TypeScript",
+    "title": "Diego Remicio | Senior Software Engineer · Applied AI",
     "description": "Senior Software Engineer in Curitiba, Brazil. A decade building web applications with international teams. Angular, TypeScript, Node.js and applied AI for voice and customer support."
   },
   "nav": {
@@ -17,11 +17,12 @@
   "hero": {
     "title": "Senior Software Engineer",
     "availability": "Open to remote work & relocation",
-    "description": "I build web apps with Angular, TypeScript and Node.js, and use AI for voice tutoring and customer support.",
+    "description": "I build scalable web applications and AI-powered products, combining a decade of frontend engineering experience with real-time voice interfaces, intelligent automation and full-stack development.",
     "work": "View projects",
     "downloadCV": "Download CV",
     "play": "Play animations",
-    "pause": "Pause animations"
+    "pause": "Pause animations",
+    "focus": "Applied AI"
   },
   "projects": {
     "title": "Selected projects",
@@ -29,26 +30,28 @@
     "preview": "View project details for {title}",
     "close": "Close preview",
     "visit": "Visit website",
-    "fullSize": "Open full screenshot",
-    "sample": "Private project. The screenshot shows the app with sample data.",
-    "clave": {
-      "type": "Freelance",
-      "description": "Online booking for a numerology practice.",
-      "alt": "The Clave de tu Ser homepage and numerology calculator link.",
-      "detail": "I built a booking flow for a numerology practice. Clients choose a time and receive an email confirmation. The owner manages availability and appointments from a private calendar."
-    },
-    "ludia": {
-      "type": "AI customer support",
-      "description": "Agents can take over a WhatsApp chat from AI and keep the full conversation in view.",
-      "alt": "LUDIA inbox showing a customer, the AI assistant and a support agent in one conversation.",
-      "detail": "I built a shared inbox where agents can take over a WhatsApp conversation, reply and hand it back to AI. The system records each handoff and checks who is in control before sending an automated reply."
-    },
+    "play": "Play the {title} demo",
+    "read": "{title} case study",
+    "sample": "Private project · Silent demo with fictional conversations.",
     "tutor": {
       "type": "Real-time voice AI",
-      "description": "Practice spoken Brazilian Portuguese and review corrections in Spanish.",
-      "alt": "A Portuguese café conversation with a correction explaining the plural of pão.",
-      "detail": "I connected the browser directly to Gemini Live for voice conversations. FastAPI issues a short-lived token and saves each exchange. Learners can interrupt the tutor and review feedback without breaking the flow of the conversation."
-    }
+      "description": "Practice Brazilian Portuguese by voice and review feedback in Spanish.",
+      "alt": "A learner opens a correction for “dois pães de queijo”, then reviews a second conversation from the history.",
+      "detail": "After moving from Peru to Curitiba, I wanted to practice Portuguese without stopping after every mistake. I built a voice tutor with Gemini Live and WebSockets. The tutor adapts to my level and lets me interrupt. FastAPI saves each exchange and corrections arrive separately, so I can look back at a phrase and read the explanation in Spanish after the call."
+    },
+    "ludia": {
+      "type": "Customer support · MVP",
+      "description": "A shared WhatsApp inbox where agents can take over automated conversations.",
+      "alt": "A customer asks about installation. An agent takes over the conversation, sees its history and replies.",
+      "detail": "I built two ways to handle customer questions. The web demo uses DeepSeek for open-ended questions. In the WhatsApp MVP, explicit rules keep answers about plans and pricing tied to information each business approves. When a customer needs a person, an agent can pick up the same thread with the full history. The system logs each handoff."
+    },
+    "clave": {
+      "type": "Freelance",
+      "description": "A numerology calculator and online booking system for a private practice.",
+      "alt": "The Clave de tu Ser homepage and numerology calculator link.",
+      "detail": "My client ran her numerology calculations in an Excel workbook. I translated the VBA logic into a web calculator and built a booking system around it. Clients choose a time and get an email confirmation. She manages availability and appointments in a private calendar."
+    },
+    "fullSize": "Open full screenshot"
   },
   "experience": {
     "title": "Experience",
@@ -77,14 +80,15 @@
     "title": "About me",
     "p1": "I’m a software engineer based in Curitiba, Brazil. I started building websites at Wunderman in 2016. Since then, I’ve worked with international teams in aviation, finance and education.",
     "p2": "I specialize in Angular, TypeScript and RxJS. I like turning complex business rules into interfaces that are easy to use. I’ve also built backend services with Node.js.",
-    "p3": "I use Claude Code with Azure DevOps and Chrome DevTools via MCP to plan changes and debug applications. I also build AI features, including real-time voice practice and the handoff from an AI assistant to a support agent."
+    "p3": "I use Claude Code with Azure DevOps and Chrome DevTools via MCP to plan changes and debug applications. In my own projects I’ve used it to build a voice tutor for Brazilian Portuguese and to test how a chat assistant can answer customer questions."
   },
   "skills": {
     "title": "Toolkit",
     "frontend": "Frontend",
     "backend": "Backend",
     "performance": "Performance",
-    "aiLlm": "Applied AI & tools"
+    "aiLlm": "Developer tools",
+    "appliedAI": "Applied AI"
   },
   "services": {
     "title": "How I can help",
@@ -112,6 +116,10 @@
       "aiWorkflows": {
         "title": "AI-assisted development workflows",
         "description": "Using Claude Code and Chrome DevTools to trace bugs, compare current behavior with requirements and verify fixes."
+      },
+      "appliedAI": {
+        "title": "Voice and chat interfaces",
+        "description": "Building real-time voice and chat experiences, from streaming audio and transcripts to automated replies and handoffs to a support team."
       }
     }
   },

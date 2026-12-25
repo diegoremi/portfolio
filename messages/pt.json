@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "Diego Remicio | Senior Software Engineer · Angular & TypeScript",
+    "title": "Diego Remicio | Senior Software Engineer · IA aplicada",
     "description": "Senior Software Engineer em Curitiba, Brasil. Uma década de desenvolvimento web com equipes internacionais. Angular, TypeScript, Node.js e IA aplicada a voz e atendimento ao cliente."
   },
   "nav": {
@@ -16,12 +16,13 @@
   },
   "hero": {
     "title": "Senior Software Engineer",
-    "availability": "Aberto a trabalho remoto e mudança de país",
-    "description": "Desenvolvo aplicações com Angular, TypeScript e Node.js. Uso IA no ensino de idiomas e no atendimento ao cliente.",
+    "availability": "Aberto a trabalho remoto e realocação",
+    "description": "Desenvolvo aplicações web escaláveis e produtos com IA. Combino uma década de experiência em frontend com desenvolvimento full stack, interfaces de voz em tempo real e automação.",
     "work": "Ver projetos",
     "downloadCV": "Baixar CV",
     "play": "Retomar animações",
-    "pause": "Pausar animações"
+    "pause": "Pausar animações",
+    "focus": "IA aplicada"
   },
   "projects": {
     "title": "Projetos em destaque",
@@ -29,26 +30,28 @@
     "preview": "Ver detalhes de {title}",
     "close": "Fechar prévia",
     "visit": "Visitar site",
-    "fullSize": "Abrir captura completa",
-    "sample": "Projeto privado. A captura mostra o aplicativo com dados de exemplo.",
-    "clave": {
-      "type": "Freelance",
-      "description": "Agendamento online de consultas de numerologia.",
-      "alt": "Página inicial de Clave de tu Ser com acesso à calculadora de numerologia.",
-      "detail": "Criei um sistema de agendamento para uma consultora de numerologia. Os clientes escolhem um horário e recebem a confirmação por e-mail. A consultora gerencia os horários e as consultas em um calendário privado."
-    },
-    "ludia": {
-      "type": "IA no atendimento",
-      "description": "O atendente assume a conversa no WhatsApp com todo o histórico da IA.",
-      "alt": "Caixa de entrada da LUDIA com mensagens de uma cliente, da IA e de um atendente na mesma conversa.",
-      "detail": "Criei uma caixa de entrada compartilhada em que atendentes podem assumir uma conversa no WhatsApp, responder e devolver o atendimento à IA. O sistema registra cada troca e verifica quem está no controle antes de enviar uma resposta automática."
-    },
+    "play": "Reproduzir demonstração de {title}",
+    "read": "Estudo de caso de {title}",
+    "sample": "Projeto privado · Demonstração sem áudio com conversas fictícias.",
     "tutor": {
       "type": "IA de voz em tempo real",
       "description": "Prática de conversação em português brasileiro com correções em espanhol.",
-      "alt": "Conversa em uma cafeteria com uma explicação em espanhol sobre o plural de pão.",
-      "detail": "Conectei o navegador diretamente ao Gemini Live para as conversas por voz. O FastAPI emite um token temporário e salva cada interação. O aluno pode interromper o tutor e conferir as correções sem perder o ritmo da conversa."
-    }
+      "alt": "Um aluno consulta a correção “dois pães de queijo” e revisa outra conversa no histórico.",
+      "detail": "Quando me mudei do Peru para Curitiba, queria praticar português sem parar a cada erro. Criei um tutor de voz com Gemini Live e WebSockets que se adapta ao meu nível e aceita interrupções. O FastAPI salva cada fala e as correções são processadas à parte. Depois da chamada, posso rever cada frase e ler a explicação em espanhol."
+    },
+    "ludia": {
+      "type": "Atendimento · MVP",
+      "description": "Uma caixa de entrada do WhatsApp em que a equipe pode assumir conversas automáticas.",
+      "alt": "Uma cliente pergunta sobre a instalação. Uma atendente assume a conversa, consulta o histórico e responde.",
+      "detail": "Testei duas formas de atender clientes. A demonstração web usa o DeepSeek para perguntas abertas. No MVP do WhatsApp, as respostas sobre planos e preços seguem regras explícitas e usam informações aprovadas por cada empresa. Quando o cliente precisa falar com alguém, um atendente assume a conversa com todo o histórico. O sistema registra cada transferência."
+    },
+    "clave": {
+      "type": "Freelance",
+      "description": "Calculadora de numerologia e agendamento online para uma consultora.",
+      "alt": "Página inicial de Clave de tu Ser com acesso à calculadora de numerologia.",
+      "detail": "Minha cliente fazia os cálculos de numerologia no Excel. Converti a lógica em VBA em uma calculadora web e criei um sistema de agendamento. Os clientes escolhem um horário e recebem a confirmação por e-mail. Ela gerencia a disponibilidade e as consultas em um calendário privado."
+    },
+    "fullSize": "Abrir captura completa"
   },
   "experience": {
     "title": "Experiência",
@@ -77,14 +80,15 @@
     "title": "Sobre mim",
     "p1": "Sou engenheiro de software e moro em Curitiba, Brasil. Comecei a desenvolver sites na Wunderman em 2016. Desde então, trabalhei com equipes internacionais de aviação, finanças e educação.",
     "p2": "Minha especialidade é o desenvolvimento com Angular, TypeScript e RxJS. Gosto de transformar regras de negócio complexas em interfaces fáceis de usar. Também desenvolvi serviços de backend com Node.js.",
-    "p3": "Uso o Claude Code com Azure DevOps e Chrome DevTools via MCP para planejar alterações e investigar erros. Também integrei IA a um tutor de voz e a uma caixa de entrada do WhatsApp em que um atendente pode assumir a conversa."
+    "p3": "Uso o Claude Code com Azure DevOps e Chrome DevTools via MCP para planejar alterações e investigar erros. Nos meus projetos, usei IA para criar um tutor de português por voz e testar como um assistente virtual pode responder às dúvidas dos clientes."
   },
   "skills": {
     "title": "Tecnologias",
     "frontend": "Frontend",
     "backend": "Backend",
     "performance": "Desempenho",
-    "aiLlm": "IA aplicada e ferramentas"
+    "aiLlm": "Ferramentas",
+    "appliedAI": "IA aplicada"
   },
   "services": {
     "title": "Como posso ajudar",
@@ -112,6 +116,10 @@
       "aiWorkflows": {
         "title": "Fluxos de desenvolvimento assistidos por IA",
         "description": "Uso de Claude Code e Chrome DevTools para investigar erros, comparar o comportamento da aplicação com os requisitos e validar correções."
+      },
+      "appliedAI": {
+        "title": "Interfaces de voz e chat",
+        "description": "Desenvolvo interfaces de voz e chat em tempo real, da transmissão de áudio e transcrição às respostas automáticas e à transferência para um atendente."
       }
     }
   },

@@ -25,8 +25,9 @@
       90deg,
       rgb(var(--wash)) 0%,
       rgb(var(--wash) / 0.98) 21%,
-      rgb(var(--wash) / 0.9) 34%,
-      rgb(var(--wash) / 0.07) 50%,
+      rgb(var(--wash) / 0.94) 34%,
+      rgb(var(--wash) / 0.71) 42%,
+      rgb(var(--wash) / 0.07) 53%,
       transparent 63%
     ),
     linear-gradient(45deg, rgb(var(--wash)) 17%, rgb(var(--wash) / 0.66) 31%, transparent 47%),
@@ -164,7 +165,13 @@
   }
   .sunset::after {
     background:
-      linear-gradient(90deg, rgb(var(--wash)) 20%, rgb(var(--wash) / 0.94) 39%, transparent 68%),
+      linear-gradient(
+        90deg,
+        rgb(var(--wash)) 20%,
+        rgb(var(--wash) / 0.94) 39%,
+        rgb(var(--wash) / 0.72) 46%,
+        transparent 65%
+      ),
       linear-gradient(rgb(var(--wash)) 4%, transparent 17%, transparent 69%, rgb(var(--wash)) 88%);
   }
 }
