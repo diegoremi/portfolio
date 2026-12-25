@@ -1,5 +1,6 @@
 import { useLocale, useTranslations } from 'next-intl';
 import { Icon } from './Icons';
+import { jobTitle, focus } from '@/data/profile';
 import Sunset from './Sunset';
 
 export default function Hero() {
@@ -11,7 +12,11 @@ export default function Hero() {
         <p className="status">{t('availability')}</p>
         <h1 id="name">Diego Remicio</h1>
         <p className="role">
-          {t('title')} <span>· {t('focus')}</span>
+          {jobTitle}{' '}
+          <span className="specialty">
+            <span className="separator">| </span>
+            {focus}
+          </span>
         </p>
         <p className="summary">{t('description')}</p>
         <div className="actions">
@@ -21,7 +26,7 @@ export default function Hero() {
           <a
             className="btn"
             href={'/cv/Diego_Remicio_CV_' + locale.toUpperCase() + '.pdf'}
-            download
+            download={`Diego-Remicio-CV-2027-${locale.toUpperCase()}.pdf`}
           >
             {t('downloadCV')} <Icon name="save" size={17} />
           </a>
